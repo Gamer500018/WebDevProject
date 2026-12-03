@@ -1,0 +1,88 @@
+/* CSS Document */
+body
+{
+background-color:lightblue;
+color:white;
+font-family:Arial;
+}
+
+input
+{
+size = 50
+}
+
+div.topbar
+{
+border-color: blue;
+border-style: solid;
+border-width:1em;
+background-color:darkblue;
+color:white;
+text-align:center;
+font-weight:bold;
+}
+div.intro
+{
+background-color:darkblue;
+text-align: center;
+border-color: blue;
+border-style: solid;
+border-width:1em;
+margin:1em;
+}
+div.main
+{
+background-color:darkblue;
+border-width: 0.5em;
+border-color: blue;
+border-style:solid;
+margin:1em;
+
+}
+h2.subheader
+{
+background-color:darkblue;
+font-weight:bold;
+border-bottom-width: 0.1em;
+border-bottom-color: blue;
+border-bottom-style: solid;
+text-align: center;
+}
+h2.header
+{
+font-weight: bold;
+text-align: center;
+}
+h2.subheader2
+{
+background-color:darkblue;
+font-weight:bold;
+border-top-width: 0.1em;
+border-top-color: blue;
+border-top-style: solid;
+border-bottom-width: 0.1em;
+border-bottom-color: blue;
+border-bottom-style: solid;
+text-align: center;
+}
+h3
+{
+border-bottom-width: 0.1em;
+border-bottom-color: blue;
+border-bottom-style: solid;
+}
+div.bottomnav
+{
+border-color: blue;
+border-style: solid;
+border-width:1em;
+background-color:darkblue;
+font-style:bold
+float: left;
+}
+p.navbar
+{
+border-bottom-width: 0.1em;
+border-bottom-color: blue;
+border-bottom-style: solid;
+}
