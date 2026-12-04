@@ -6,12 +6,9 @@ color:white;
 font-family:Arial;
 }
 
-input
-{
-size = 50
-}
 
-div.topbar
+
+header
 {
 border-color: blue;
 border-style: solid;
@@ -71,14 +68,13 @@ border-bottom-width: 0.1em;
 border-bottom-color: blue;
 border-bottom-style: solid;
 }
-div.bottomnav
+footer
 {
 border-color: blue;
 border-style: solid;
 border-width:1em;
 background-color:darkblue;
-font-style:bold
-float: left;
+font-weight:bold;
 }
 p.navbar
 {
