@@ -29,8 +29,42 @@
                 <input type = "submit" value = "Enter">
             </fieldset>
         </form>
+                <!-- actionpage doesn't exist, so the form won't actually check your password before letting you in - no time.-->
+
+        <form action = "actionpage" name = "CreateAccount">
+            <legend>Create New Account:</legend>
+                <fieldset>
+                    <legend>Choose a username and Password:</legend>
+                        <label for="newusername">Username:</label><br>
+                        <input type="text" id = "newuusername" name = "newusername" value = "Tester"><br>
+                        <label for= "password">Password:</label><br>
+                </fieldset>
+                <fieldset>
+                    <legend>Recieve Email Notifications:</legend>
+                    <input name="email" id=“emailYes” value="yes" type="radio" >
+                    <label for=“emailYes”>Yes </label>
+                    <input name="email" id=“emailNo” value="no" type="radio" >
+                    <label for=“emailNo”>No</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Enter Your Email Address:</legend>
+                        <label for="address">Email Address:</label><br>
+                        <input type= "text" id = "address" name= "address">
+                </fieldset>
+                <fieldset>
+                    <legend>Genres:</legend>
+                    <input type="checkbox" name="options" id=“optionsrts“ value="rts" checked=“checked” >
+                    <label for=“optionsrts”>Do you want to recieve notifications for RTS games, like Company Of Heroes?</label><br>
+                    <input type="checkbox" name="options" id=“optionsturn“ value="turn" >
+                    <label for=“optionsturn” >Do you want notifications about turn based strategy games, lke Civilisation VI? </label><br>
+                    <input type="checkbox" name="options" id=“options4x” value="4x" >
+                    <label for=“options4x”>Do you want notifications about 4x games, like Sword Of The Stars? </label><br>
+                    <input type="checkbox" name= "options" id=“optionstbt” value="tbt" >
+                    <label for=“optionstbt” >Do you want notifications for turn based tactics games, like XCOM? </label><br>
+                    <!-- since the UI is barebones as shit there's nowhere to actually display notifications but this is a prototype and I do not have time to look that up-->
+                </fieldset>
+        </form>
             
-        <!-- actionpage doesn't exist, so the form won't actually check your password before letting you in - no time.-->
         
     </div>
     
