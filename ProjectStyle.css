@@ -6,7 +6,18 @@ color:white;
 font-family:Arial;
 }
 
-
+a:link
+{
+color:green;
+}
+a:hover
+{
+text-decoration:highlight;
+}
+a:visited
+{
+color:pink;
+}
 
 header
 {
