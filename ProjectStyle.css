@@ -5,7 +5,12 @@ background-color:lightblue;
 color:white;
 font-family:Arial;
 }
-
+p
+{
+text-align:left;
+margin-left:5%;
+margin-right:10%;
+}
 a:link
 {
 color:green;
@@ -18,7 +23,27 @@ a:visited
 {
 color:pink;
 }
+figure.hero
+{
+text-align:center;
+border-color: blue;
+border-style: solid;
+border-width:5px;
+background-color:darkblue;
+margin:auto;
+}
 
+figure.icon
+{
+float:left;
+}
+li
+{
+text-align:left;
+margin-left:5%;
+margin-right:10%;
+clear:left;
+}
 header
 {
 border-color: blue;
@@ -44,7 +69,6 @@ background-color:darkblue;
 border-width: 0.5em;
 border-color: blue;
 border-style:solid;
-margin:1em;
 
 }
 h2.subheader
